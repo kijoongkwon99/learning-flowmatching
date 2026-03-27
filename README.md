@@ -19,14 +19,24 @@ The following figures compare sample quality across different numbers of functio
 
 <p align="center">
   <img src="assets/NFEs/vanilla_cfm.png" width="24%" />
+  <sub>Vanilla Flow Matching</sub>
+</p>
+<p align="center">
   <img src="assets/NFEs/meanflow.png" width="24%" />
+  <sub>MeanFlow</sub>
+</p>
+<p align="center">
   <img src="assets/NFEs/improved_meanflow.png" width="24%" />
+  <sub>Improved MeanFlow</sub>
+</p>
+<p align="center">
   <img src="assets/NFEs/alphaflow.png" width="24%" />
+  <sub>Alpha Flow</sub>
 </p>
 
 <p align="center">
   <sub>
-    From left to right: Vanilla Flow Matching, Mean Flow, Improved Mean Flow, and Alpha Flow.
+    From up to down: Vanilla Flow Matching, Mean Flow, Improved Mean Flow, and Alpha Flow.
   </sub>
 </p>
 
@@ -41,14 +51,25 @@ For Mean Flow, Improved Mean Flow, and Alpha Flow, the intermediate steps are vi
 
 <p align="center">
   <img src="assets/Samplings/vanilla_cfm.png" width="24%" />
-  <img src="assets/Samplings/meanflow.png" width="24%" />
-  <img src="assets/Samplings/improved_meanflow.png width="24%" />
-  <img src="assets/Samplings/alphaflow.png" width="24%" />
+  <sub>Vanilla Flow Matching</sub>
 </p>
+<p align="center">
+  <img src="assets/Samplings/meanflow.png" width="24%" />
+  <sub>MeanFlow</sub>
+</p>
+<p align="center">
+  <img src="assets/Samplings/improved_meanflow.png width="24%" />
+  <sub>Improved MeanFlow</sub>
+</p>
+<p align="center">
+  <img src="assets/Samplings/alphaflow.png" width="24%" />
+  <sub>Alpha Flow</sub>
+</p>
+
 
 <p align="center">
   <sub>
-    From left to right: Vanilla Flow Matching, Mean Flow, Improved Mean Flow, and Alpha Flow.
+    From up to down: Vanilla Flow Matching, Mean Flow, Improved Mean Flow, and Alpha Flow.
   </sub>
 </p>
 
