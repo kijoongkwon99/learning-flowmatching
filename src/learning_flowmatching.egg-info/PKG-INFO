@@ -1,0 +1,38 @@
+Metadata-Version: 2.4
+Name: learning-flowmatching
+Version: 0.1.0
+Summary: Flow Matching practice code
+Author: kijoongkwon
+Requires-Python: >=3.12
+Description-Content-Type: text/markdown
+Requires-Dist: torch
+Requires-Dist: numpy
+Requires-Dist: matplotlib
+Requires-Dist: tqdm
+
+learning-flowmatching/
+├─ ckpts/
+├─ data/
+└─ src/
+   └─ learning_flowmatching/
+      ├─ inference/
+      │  ├─ sampler.py
+      │  ├─ solver.py
+      │  ├─ utils.py
+      │  └─ visualization.py
+      ├─ method/
+      │  ├─ alpha_flow.py
+      │  ├─ diffusion.py
+      │  ├─ improved_meanflow.py
+      │  ├─ meanflow.py
+      │  └─ vanilla_cfm.py
+      ├─ models/
+      │  ├─ dit.py
+      │  ├─ mlp.py
+      │  └─ unet.py
+      └─ train/
+         ├─ prepare_dataset/
+         │  ├─ audio_dataset.py
+         │  ├─ image_dataset.py
+         │  └─ toy_dataset.py
+         └─ train.py

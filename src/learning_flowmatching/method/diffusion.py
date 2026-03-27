@@ -1,0 +1,3 @@
+class Diffusion:
+    pass
+
