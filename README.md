@@ -172,34 +172,36 @@ Includes:
 ---
 
 ## Project Structure
-
+```
 learning-flowmatching/
-├─ ckpts/
+├─ assets/
 ├─ data/
+├─ outputs/
 └─ src/
    └─ learning_flowmatching/
       ├─ inference/
       │  ├─ sampler.py
-      │  ├─ solver.py
-      │  ├─ utils.py
-      │  └─ visualization.py
+      │  └─ solver.py
       ├─ method/
       │  ├─ alpha_flow.py
-      │  ├─ diffusion.py
+      │  ├─ diffusion.py        # TBD
       │  ├─ improved_meanflow.py
       │  ├─ meanflow.py
       │  └─ vanilla_cfm.py
       ├─ models/
-      │  ├─ dit.py
+      │  ├─ dit.py              # TBD
       │  ├─ mlp.py
-      │  └─ unet.py
+      │  └─ unet.py             # TBD
+      ├─ utils/
+      │  ├─ utils.py
+      │  └─ visualization.py
       └─ train/
          ├─ prepare_dataset/
-         │  ├─ audio_dataset.py
-         │  ├─ image_dataset.py
+         │  ├─ audio_dataset.py # TBD
+         │  ├─ image_dataset.py # TBD
          │  └─ toy_dataset.py
          └─ train_cli.py
-
+```
 ---
 
 
